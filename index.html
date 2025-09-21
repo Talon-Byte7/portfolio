@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>罗晋嘉 - 个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">罗晋嘉</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-i18n="nav.home">首页</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">关于我</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">项目</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">联系我</a></li>
+            </ul>
+            <div class="nav-controls">
+                <div class="theme-switcher">
+                    <button class="theme-btn" id="theme-toggle" title="切换主题">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                </div>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="zh">中文</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主页英雄区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero.title">罗晋嘉</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Python Developer</p>
+            <p class="hero-description" data-i18n="hero.description">专注于消息中间件、分布式系统和云原生应用开发</p>
+            <button class="cta-button" onclick="scrollToSection('projects')" data-i18n="hero.cta">查看我的作品</button>
+        </div>
+    </section>
+
+    <!-- 关于我部分 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.title">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="intro-section">
+                        <h3 data-i18n="about.intro">个人简介</h3>
+                        <p data-i18n="about.intro">我是一名Python开发者，专注于消息中间件、分布式系统和云原生应用开发。我热爱编程，享受解决复杂问题的过程，致力于构建高效、可扩展的系统。</p>
+                        <p data-i18n="about.hobbies">在业余时间，我喜欢阅读技术书籍、参与开源项目、学习新技术，也热衷于分享技术心得。</p>
+                        <p><strong data-i18n="about.hobbies">兴趣爱好：</strong><span data-i18n="about.hobbies">动漫、音乐、游戏</span></p>
+                    </div>
+
+                    <div class="skills-section">
+                        <h3 data-i18n="about.skills">技能专长</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item expert">
+                                <span class="skill-name" data-i18n="about.python">Python</span>
+                                <div class="skill-level">
+                                    <div class="skill-bar" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item expert">
+                                <span class="skill-name" data-i18n="about.mongodb">MongoDB</span>
+                                <div class="skill-level">
+                                    <div class="skill-bar" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item advanced">
+                                <span class="skill-name" data-i18n="about.nextjs">Next.js</span>
+                                <div class="skill-level">
+                                    <div class="skill-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item advanced">
+                                <span class="skill-name" data-i18n="about.docker">Docker</span>
+                                <div class="skill-level">
+                                    <div class="skill-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-section">
+                        <h3 data-i18n="about.experience">专业经历</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-date">2010-2014</div>
+                                <div class="timeline-content">
+                                    <h4 data-i18n="about.edu2010">清华大学</h4>
+                                    <p data-i18n="about.edu2010">计算机科学与技术 本科</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2014-2017</div>
+                                <div class="timeline-content">
+                                    <h4 data-i18n="about.edu2014">清华大学</h4>
+                                    <p data-i18n="about.edu2014">计算机科学与技术 硕士</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2017-2020</div>
+                                <div class="timeline-content">
+                                    <h4 data-i18n="about.work2017">腾讯科技</h4>
+                                    <p data-i18n="about.work2017">高级软件工程师</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2020-2023</div>
+                                <div class="timeline-content">
+                                    <h4 data-i18n="about.work2020">字节跳动</h4>
+                                    <p data-i18n="about.work2020">技术专家</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2023-至今</div>
+                                <div class="timeline-content">
+                                    <h4 data-i18n="about.work2023">自由职业</h4>
+                                    <p data-i18n="about.work2023">全栈开发工程师</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="achievements-section">
+                        <h3 data-i18n="about.achievements">个人成就</h3>
+                        <div class="achievements-list">
+                            <div class="achievement-item">
+                                <div class="achievement-icon">🏆</div>
+                                <div class="achievement-content">
+                                    <h4 data-i18n="about.achievement1">清华大学优秀毕业生</h4>
+                                    <p data-i18n="about.achievement1">2014年获得校级优秀毕业生称号</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon">🥇</div>
+                                <div class="achievement-content">
+                                    <h4 data-i18n="about.achievement2">ACM程序设计竞赛亚洲区金牌</h4>
+                                    <p data-i18n="about.achievement2">2013年获得亚洲区金牌</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon">🎖️</div>
+                                <div class="achievement-content">
+                                    <h4 data-i18n="about.achievement3">开源项目贡献者</h4>
+                                    <p data-i18n="about.achievement3">GitHub上获得5k+ Stars的开源项目</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-icon">📚</div>
+                                <div class="achievement-content">
+                                    <h4 data-i18n="about.achievement4">技术博客作者</h4>
+                                    <p data-i18n="about.achievement4">技术博客阅读量超过10万次</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="微信图片_20250920222217.jpg" alt="个人照片" class="profile-image" data-i18n="profile_image_alt">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示部分 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects.title">我的项目</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="电商平台项目" data-i18n="projects.ecommerce">
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="projects.ecommerce">电商平台</h3>
+                        <p data-i18n="projects.ecommerce.desc">基于微服务架构的电商平台，支持高并发访问和分布式事务处理</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-i18n="projects.view">查看项目</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop" alt="任务管理应用" data-i18n="projects.task">
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="projects.task">智能任务管理</h3>
+                        <p data-i18n="projects.task.desc">AI驱动的任务管理系统，支持智能分类和优先级排序</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-i18n="projects.view">查看项目</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop" alt="数据可视化项目" data-i18n="projects.dataviz">
+                    </div>
+                    <div class="project-info">
+                        <h3 data-i18n="projects.dataviz">数据可视化平台</h3>
+                        <p data-i18n="projects.dataviz.desc">企业级数据可视化解决方案，支持多种图表类型和实时数据更新</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-i18n="projects.view">查看项目</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式部分 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact.title">联系我</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.social">联系方式</h3>
+                    <p data-i18n="contact.desc">欢迎与我联系，我会尽快回复您的消息</p>
+                    <div class="social-links-vertical">
+                        <a href="https://github.com/Talon-Byte7" class="social-link-vertical" target="_blank">
+                            <span class="social-icon">🌐</span>
+                            <span>GitHub</span>
+                            <small>查看我的开源项目</small>
+                        </a>
+                        <a href="mailto:12110592xx@qq.com" class="social-link-vertical">
+                            <span class="social-icon">📧</span>
+                            <span>邮箱</span>
+                            <small>12110592xx@qq.com</small>
+                        </a>
+                    </div>
+                    <div class="contact-details">
+                        <h4 data-i18n="contact.hours">工作时间</h4>
+                        <ul class="contact-list">
+                            <li data-i18n="contact.timezone">时区：UTC+8 (北京时间)</li>
+                            <li data-i18n="contact.response">回复时间：24小时内</li>
+                            <li data-i18n="contact.availability">工作日：周一至周五</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name" data-i18n="contact.name">姓名</label>
+                            <input type="text" id="name" name="name" required data-i18n-placeholder="contact.name.placeholder">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="contact.email">邮箱</label>
+                            <input type="email" id="email" name="email" required data-i18n-placeholder="contact.email.placeholder">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="contact.message">留言</label>
+                            <textarea id="message" name="message" rows="5" required data-i18n-placeholder="contact.message.placeholder"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" data-i18n="contact.submit">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer.copyright">&copy; 2024 罗晋嘉. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
